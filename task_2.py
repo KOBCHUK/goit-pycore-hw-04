@@ -22,13 +22,12 @@ def get_cats_info(path):
     except ValueError:
         print(f"Помилка: некоректний формат даних у файлі '{path}'. Очікується формат: id,name,age.")
         return []
-    
+
     return cats
 
-if __name__ == "__main__":
-    # Перевірка на валідному файлі
-    cats_info = get_cats_info("cats_file.txt")
-    print(cats_info)
+# Перевірка на валідному файлі
+cats_info = get_cats_info("cats_file.txt")
+print(cats_info)
 
-    # Перевірка на неіснуючому файлі
-    print("Неіснуючий файл:", get_cats_info("non_existent.txt"))
+# Перевірка на неіснуючому файлі
+print("Неіснуючий файл:", get_cats_info("non_existent.txt"))

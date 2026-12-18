@@ -29,11 +29,11 @@ def calculate_salary_stats(file_path):
     return (total, average)
 
 
-if __name__ == "__main__":
-    # Перевірка на валідному файлі
-    total, average = calculate_salary_stats("salary_file.txt")
-    print(f"Загальна сума заробітної плати: {total}, Середня заробітна плата: {average}")
 
-    # Перевірка на неіснуючому файлі
-    total_err, avg_err = calculate_salary_stats("non_existent.txt")
-    print(f"Неіснуючий файл -> total: {total_err}, average: {avg_err}")
+# Перевірка на валідному файлі
+total, average = calculate_salary_stats("salary_file.txt")
+print(f"Загальна сума заробітної плати: {total}, Середня заробітна плата: {average}")
+
+# Перевірка на неіснуючому файлі
+total_err, avg_err = calculate_salary_stats("non_existent.txt")
+print(f"Неіснуючий файл -> total: {total_err}, average: {avg_err}")
